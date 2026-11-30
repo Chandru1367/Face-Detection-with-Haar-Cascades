@@ -1,5 +1,13 @@
 # Image Processing using OpenCV – ROI Segmentation, Handwriting Detection and Object Detection
 
+## Developed By:
+
+### Name : Chandru M
+
+### Reg No: 212224230041
+
+
+
 ## Aim
 
 To write a Python program using OpenCV and Matplotlib to perform the following image processing operations:
@@ -61,9 +69,7 @@ iii) Perform object detection with labels in an image using the MobileNet-SSD pr
 - Step 12: Display the final object detection result using `plt.imshow()`.
 
 ## Program:
-Done By : Chandru M
-<BR>
-Reg No : 212224230041
+
 ```python
 I) ROI Segmentation in an Image using Bitwise AND
 
